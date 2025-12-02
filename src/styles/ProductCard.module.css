@@ -1,0 +1,65 @@
+/* src/styles/ProductCard.module.css */
+.card {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 0.75em;
+    border: 0.06em solid #e0e0e0;
+    border-radius: 0.6em;
+    padding: 0.8em;
+    background: #fff;
+    box-shadow: 0 0.2em 0.4em rgba(0, 0, 0, 0.04);
+}
+
+.imageWrap {
+    position: relative;
+    width: 100%;
+    padding-top: 66%;
+    /* יחס 3:2 */
+    overflow: hidden;
+    border-radius: 0.4em;
+    background: #f7f7f7;
+}
+
+.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    font-size: 0.9em;
+    color: #999;
+}
+
+.body {
+    padding: 0.4em 0;
+}
+
+.title {
+    font-size: 1.05em;
+    margin: 0 0 0.3em 0;
+}
+
+.desc {
+    font-size: 0.9em;
+    color: #555;
+    margin: 0 0 0.6em 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.6em;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 1em;
+}
+
+.buy {
+    border: none;
+    padding: 0.45em 0.8em;
+    font-size: 0.95em;
+    border-radius: 0.45em;
+    cursor: pointer;
+}
